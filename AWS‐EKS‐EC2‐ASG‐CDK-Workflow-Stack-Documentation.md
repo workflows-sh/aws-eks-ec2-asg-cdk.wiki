@@ -1,0 +1,1 @@
+Welcome to the documentation for the aws-eks-ec2-asg-cdk workflow stack!
