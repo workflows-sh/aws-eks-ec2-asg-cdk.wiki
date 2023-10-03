@@ -4,7 +4,9 @@
 
 This repo contains a complete, functional PaaS workflow with integrated GitOps and ChatOps features. Designed for deployment to AWS infrastructure, this workflow supports EKS on EC2, Aurora, SQS, Redis, and Autoscaling—all orchestrated by CDK.
 
-## Add environment variables to Secrets Store
+## Prerequisites
+
+### Add environment variables to Secrets Store
 
 > Resource: [Using Secrets and Configs via Dashboard](https://cto.ai/docs/secrets-and-configs-dashboard)
 
@@ -17,7 +19,7 @@ Create new environment variables via your Secrets Store on the CTO.ai Dashboard,
 
 This wiki has more information on [generating your AWS and GitHub credentials](https://github.com/workflows-sh/aws-eks-ec2-asg-cdk/wiki/Generating-access-tokens).
 
-## Install the repo locally
+### Install the repo locally
 
 Clone the GitHub repository for this workflow stack locally, then change in to the directory:
 
@@ -26,7 +28,9 @@ git clone https://github.com/workflows-sh/aws-eks-ec2-asg-cdk.git
 cd aws-eks-ec2-asg-cdk
 ```
 
-## Build Pipelines locally with CTO.ai CLI
+## Usage
+
+### Build Pipelines locally with CTO.ai CLI
 
 Run the following CLI command to build the repo's Pipelines workflow locally:
 
@@ -38,7 +42,7 @@ Then, when prompted, select the `sample-app-pipeline` workflow from the list. Th
 
 The resulting Docker image will be tagged with the name and version specified in the workflow's `ops.yml` file.
 
-## Run Pipelines locally with CTO.ai CLI
+### Run Pipelines locally with CTO.ai CLI
 
 Run the following CLI command to run the repo's Pipelines workflow locally:
 
