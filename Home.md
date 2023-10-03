@@ -13,7 +13,7 @@ Create new environment variables via your Secrets Store on the CTO.ai Dashboard,
 - `AWS_ACCOUNT_NUMBER`
 - `GITHUB_TOKEN`
 
-This wiki has more information on [generating your AWS and GitHub credentials](https://github.com/workflows-sh/aws-eks-ec2-asg-cdk/wiki/Generating%20access%20tokens.md).
+This wiki has more information on [generating your AWS and GitHub credentials](https://github.com/workflows-sh/aws-eks-ec2-asg-cdk/wiki/Generating-access-tokens).
 
 ## Install the repo locally
 
