@@ -1,6 +1,8 @@
 ![aws-eks-ec2 Banner Image](https://raw.githubusercontent.com/wiki/workflows-sh/aws-eks-ec2-asg-cdk/_assets/banner.svg)
 
-# AWS-EKS-EC2-ASG-CDK Workflow Stack Documentation
+## AWS-EKS-EC2-ASG-CDK Workflow Stack Documentation
+
+This repo contains a complete, functional PaaS workflow with integrated GitOps and ChatOps features. Designed for deployment to AWS infrastructure, this workflow supports EKS on EC2, Aurora, SQS, Redis, and Autoscaling—all orchestrated by CDK.
 
 ## Add environment variables to Secrets Store
 
